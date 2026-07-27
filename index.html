@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Фабрика мебели Сейшелы</title>
+
+    <!-- Исправленное подключение ДВУХ шрифтов: Cormorant и Montserrat -->
+    <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link href="https://googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet"
+    />
+
+    <!-- Подключение файлов стилей -->
+    <link rel="stylesheet" href="css/style.css" />
+  
+  </head>
+  <body>
+    <div id="page-content">
+    <header class="site-header">
+      <nav>
+        <a href="#" class="menu-btn"><h1 class="menu-title">Меню</h1></a>
+      </nav>
+      <div class="logo"><img src="image/imagelogo.png" alt="Логотип" /></div>
+      <nav>
+        <ul>
+          <li><a href="pages/wireframe1/log.html">Головна</a></li>
+          <li><a href="pages/wireframe1/log.html">Про нас</a></li>
+          <li><a href="pages/wireframe1/log.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="side-menu">
+      <a href="pages/wireframe1/log.html" class="menu-item">Вітальня</a>
+      <a href="pages/wireframe1/log.html" class="menu-item">Кухня</a>
+      <a href="pages/wireframe1/log.html" class="menu-item">Спальня</a>
+      <a href="pages/wireframe1/log.html" class="menu-item">Корпусні меблі</a>
+      <a href="pages/wireframe1/log.html" class="menu-item">М'які меблі</a>
+    </div>
+
+    <section class="hero">
+      <img src="image/imagehero.png" alt="Главный баннер" />
+    </section>
+
+    <!-- Бічне меню -->
+    <aside class="side-nav">
+      <ul>
+        <li><a href="pages/wireframe1/log.html">Головна</a></li>
+        <li><a href="pages/wireframe1/log.html">Портфоліо</a></li>
+        <li><a href="pages/wireframe1/log.html">Блог</a></li>
+        <li><a href="pages/wireframe1/log.html">Підтримка</a></li>
+      </ul>
+    </aside>
+
+    <!-- Секция карточек -->
+    <section id="cards">
+      <div class="title-container">
+        <h2 class="section-title">Що ми виготовляєм...</h2>
+      </div>
+
+      <div class="carousel-wrapper">
+        <div class="nav-zone zone-left" id="btnLeft">
+          <span class="arrow">‹</span>
+        </div>
+
+        <div class="cards-full-row" id="cardsRow">
+          <div class="card-item">
+            <a href="pages/wireframe1/log.html">
+              <img class="card-img-adaptive" src="./image/3.png" alt="Кухні"
+            />
+            <div class="card-overlay"><h3>Кухні</h3></div>
+          </a></div>
+          <div class="card-item">
+           <a href="pages/wireframe1/log.html"> <img
+              class="card-img-adaptive"
+              href="pages/wireframe1/log.html"
+              src="./image/1.png"
+              alt="Шафи"
+            />
+            <div class="card-overlay"><h3>Шафи та зберігання</h3></div>
+          </div></a>
+          
+          <div class="card-item">
+           <a href="pages/wireframe1/log.html"><img class="card-img-adaptive" src="./image/2.png" alt="Кроваті" />
+            <div class="card-overlay"><h3>Кроваті</h3></div>
+          </div></a> 
+          <div class="card-item">
+            <a href="pages/wireframe1/log.html"><img
+              class="card-img-adaptive"
+              href="pages/wireframe1/log.html"
+              src="./image/4.png"
+              alt="М'які меблі"
+            />
+            <div class="card-overlay"><h3>М'які меблі</h3></div>
+          </div></a>
+          <div class="card-item">
+            <a href="pages/wireframe1/log.html"><img
+              class="card-img-adaptive"
+              href="pages/wireframe1/log.html"
+              src="./image/6.png"
+              alt="Столи та стільці"
+            />
+            <div class="card-overlay"><h3>Столи та стільці</h3></div>
+          </div></a>
+          <div class="card-item">
+           <a href="pages/wireframe1/log.html"> <img
+              class="card-img-adaptive"
+              href="pages/wireframe1/log.html"
+              src="./image/5.png"
+              alt="Меблі під заказ"
+            />
+            <div class="card-overlay"><h3>Меблі під заказ</h3></div>
+          </div></a>
+          <div class="card-item">
+            <a href="pages/wireframe1/log.html"><img
+              class="card-img-adaptive"
+              href="pages/wireframe1/log.html"
+              src="./image/7.png"
+              alt="Тумби та полиці"
+            />
+            <div class="card-overlay"><h3>Тумби та полиці</h3></div>
+          </div></a>
+        </div>
+
+        <div class="nav-zone zone-right" id="btnRight">
+          <span class="arrow">›</span>
+        </div>
+      </div>
+    
+    </section>
+
+    <!-- 1. СЕКЦІЯ: ПОПУЛЯРНЕ (#sell) -->
+    <section id="sell">
+       <div class="title-container">
+          <h2 class="section-title">Популярні товари</h2>
+        </div> 
+
+          <div class="sell-header">
+          <a href="pages/wireframe1/log.html" class="view-all-btn"
+            >Дивитись все &rarr;</a
+          >
+        </div>
+
+        <!-- Сучасна сітка Grid для 4-х товарів -->
+        <div class="products-grid">
+          <!-- Картка 1 -->
+          <div class="product-item">
+            <div class="product-img-box">
+              <img src="./image/11.png" alt="Крісло Leaf" />
+            </div>
+            <div class="leaf">
+              <h4 class="product-name">Крісло Leaf</h4>
+              <p class="product-desc">із масиву дуба</p>
+              <div class="product-footer">
+                <span class="product-price">45 $</span>
+                <button class="like-btn">&#9825;</button>
+              </div>
+            </div>
+          </div>
+          <!-- Картка 2 -->
+          <div class="product-item">
+            <div class="product-img-box">
+              <img src="./image/44.png" alt="Стіл Nordic" />
+            </div>
+            <div class="leaf">
+              <h4 class="product-name">Стіл Nordic</h4>
+              <p class="product-desc">натуральний ясень</p>
+              <div class="product-footer">
+                <span class="product-price">50 $</span>
+                <button class="like-btn">&#9825;</button>
+              </div>
+            </div>
+          </div>
+          <!-- Картка 3 -->
+          <div class="product-item">
+            <div class="product-img-box">
+              <img src="./image/33.png" alt="Комод Soft" />
+            </div>
+            <div class="leaf">
+              <h4 class="product-name">Комод Soft</h4>
+              <p class="product-desc">із дерева та ротангу</p>
+              <div class="product-footer">
+                <span class="product-price">160 $</span>
+                <button class="like-btn">&#9825;</button>
+              </div>
+            </div>
+          </div>
+          <!-- Картка 4 -->
+          <div class="product-item">
+            <div class="product-img-box">
+              <img src="./image/22.png" alt="Диван Linen" />
+            </div>
+            <div class="leaf">
+              <h4 class="product-name">Диван Linen</h4>
+              <p class="product-desc">лляна оббивка</p>
+              <div class="product-footer">
+                <span class="product-price">420 $</span>
+                <button class="like-btn">&#9825;</button>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <!-- 2. СЕКЦІЯ: ОСОБЛИВОСТІ РОБОТИ (#mainwork) -->
+    <section id="mainwork">
+      <div class="container">
+        <div class="features-flex-row">
+          <div class="feature-badge">
+            <span class="feature-icon">&#127183;</span>
+            <div class="feature-text">
+              <h5>Натуральні матеріали</h5>
+            </div>
+          </div>
+          <div class="feature-badge">
+            <span class="feature-icon">&#9999;</span>
+            <div class="feature-text">
+              <h5>Ручна робота</h5>
+              <p>і увага до деталей</p>
+            </div>
+          </div>
+          <div class="feature-badge">
+            <span class="feature-icon">&#128666;</span>
+            <div class="feature-text">
+              <h5>Швидка доставка</h5>
+              <p>по всій Україні</p>
+            </div>
+          </div>
+          <div class="feature-badge">
+            <span class="feature-icon">&#128737;</span>
+            <div class="feature-text">
+              <h5>Гарантія 2 роки</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. СЕКЦІЯ: НАТХНЕННЯ (#muse) -->
+    <section id="muse">
+      <div class="container">
+        <div class="muse-banner-full">
+          <!-- Повнорозмірне фото інтер'єру з рваним краєм як на макеті -->
+          <div class="muse-img-side">
+            <img src="./image/4947.png" alt="Натхнення в інтер'єрі" />
+          </div>
+          <!-- Блок з текстом з правого боку -->
+          <div class="muse-text-side">
+            <h2 class="muse-title">Натхнення<br />у кожній деталі</h2>
+            <p class="muse-desc">
+              Створюємо меблі, які роблять вашу оселю особливою
+            </p>
+            <a href="pages/wireframe1/log.html" class="muse-link"
+              >Читати журнал &rarr;</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. СЕКЦІЯ: ПІДПИСАТИСЬ (#sub) -->
+    <section id="sub">
+      <div class="container">
+        <div class="sub-container">
+          <h4 class="sub-title">
+            Будьте в курсі новинок и отримуйте натхнення
+          </h4>
+          <form class="sub-form">
+            <input type="email" placeholder="Ваш e-mail" required />
+            <button type="submit" class="sub-submit-btn">Підписатись</button>
+          </form>
+          <label class="sub-checkbox-label">
+            <input type="checkbox" required />
+            <span>Я згодна з політикою конфіденційності</span>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. СЕКЦІЯ: ПІДВАЛ (footer) -->
+    <footer class="site-footer">
+      <div class="footer-grid-top">
+        <!-- Логотип та соцмережі -->
+        <div class="footer-brand-column">
+          <div class="footer-logo">
+            <img src="image/imagelogo.png" alt="Logo" />
+          </div>
+          <div class="footer-socials">
+            <a href="#">&#128247;</a>
+            <!-- Instagram -->
+            <a href="#">&#127386;</a>
+            <!-- Telegram -->
+            <a href="#">&#120143;</a>
+            <!-- Twitter/X -->
+          </div>
+        </div>
+
+        <!-- Меню Каталог -->
+        <div class="footer-links-column">
+          <h4>Каталог</h4>
+          <ul>
+            <li><a href="pages/wireframe1/log.html">М'які меблі</a></li>
+            <li><a href="pages/wireframe1/log.html">Столи та стільці</a></li>
+            <li><a href="pages/wireframe1/log.html">Кухні</a></li>
+            <li><a href="pages/wireframe1/log.html">Кроваті</a></li>
+            <li><a href="pages/wireframe1/log.html">Шкафи</a></li>
+          </ul>
+        </div>
+
+        <!-- Меню Покупцям -->
+        <div class="footer-links-column">
+          <h4>Покупцям</h4>
+          <ul>
+            <li><a href="pages/wireframe1/log.html">Доставка і оплата</a></li>
+            <li><a href="pages/wireframe1/log.html">Повернення і обмін</a></li>
+            <li><a href="pages/wireframe1/log.html">Гарантія</a></li>
+            <li>
+              <a href="pages/wireframe1/log.html">Питання та відповіді</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Меню Про нас -->
+        <div class="footer-links-column">
+          <h4>Про нас</h4>
+          <ul>
+            <li><a href="pages/wireframe1/log.html">Про компанію</a></li>
+            <li><a href="pages/wireframe1/log.html">Виробництво</a></li>
+            <li><a href="pages/wireframe1/log.html">Матеріали</a></li>
+            <li><a href="#">Контакти</a></li>
+          </ul>
+        </div>
+
+        <!-- Контакти -->
+        <div class="footer-links-column">
+          <h4>Контакты</h4>
+          <p class="footer-phone">0 (800) 123-45-67</p>
+          <p class="footer-email">info@natura.ua</p>
+          <p class="footer-address">м. Київ, вул. Лісова, д. 12</p>
+        </div>
+      </div>
+
+      <!-- Нижня плашка підвалу -->
+      <div class="footer-bottom-bar">
+        <p class="copyright">&copy; 2026 Natura. Всі права захищені.</p>
+        <div class="payment-icons">
+          <span>VISA</span>
+          <span>MasterCard</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script></div>
+  </body>
+</html>
